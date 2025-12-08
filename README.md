@@ -16,6 +16,21 @@
 
 ---
 
+## 🎮 Mission Control
+
+<div align="center">
+
+|       📂 **Loot (Submissions)**       |               📁 **Quests (Source Code)**                |
+| :-----------------------------------: | :------------------------------------------------------: |
+| [`📂 Open Inventory (PDFs)`](./PDFs/) | [`📂 View Map (Source Code)`](./Chapters%20Assignments/) |
+|          _Ready for Turn-in_          |                      _Raw Gameplay_                      |
+
+</div>
+
+---
+
+## 🖥️ World Map
+
 <pre>
 <span style="color: #61afef;">📂 Dr Sara Advanced Assignment</span>
 ├── <span style="color: #e06c75;">📄 README.md</span>                <span style="color: #5c6370;"># Start Menu</span>
