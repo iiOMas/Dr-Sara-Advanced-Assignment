@@ -55,5 +55,5 @@
 ---
 
 <div align="center">
-<i>✨ Crafted with lines of code, gallons of coffee ☕, and +1000 Aura 🎮 ✨</i>
+<i>✨ Crafted with lines of code, gallons of coffee ☕, and +1000 XP 🎮 ✨</i>
 </div>
