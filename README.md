@@ -6,9 +6,9 @@
 
 **Section 01**
 
-![Python](https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Build](https://img.shields.io/badge/Build-Passing-success?style=for-the-badge)
-![Code](https://img.shields.io/badge/Code-Clean-blueviolet?style=for-the-badge)
+![Level](https://img.shields.io/badge/Level-99-red?style=for-the-badge&logo=nintendo-switch&logoColor=white)
+![Class](https://img.shields.io/badge/Class-Python_Wizard-blueviolet?style=for-the-badge)
+![XP](https://img.shields.io/badge/XP-MAX-green?style=for-the-badge)
 
 <br>
 
@@ -16,38 +16,38 @@
 
 ---
 
-## � Project Hub
+## 🎮 Mission Control
 
 <div align="center">
 
-|  📂 **Submission Files**  |              📁 **Source Code**               |
-| :-----------------------: | :-------------------------------------------: |
-| [`📂 View PDFs`](./PDFs/) | [`📂 Browse Code`](./Chapters%20Assignments/) |
-|  _Final Solutions Ready_  |             _Raw Implementation_              |
+|   📂 **Loot (Submissions)**    |        📁 **Quests (Source Code)**         |
+| :----------------------------: | :----------------------------------------: |
+| [`📂 Open Inventory`](./PDFs/) | [`📂 View Map`](./Chapters%20Assignments/) |
+|      _Ready for Turn-in_       |               _Raw Gameplay_               |
 
 </div>
 
 ---
 
-## 🖥️ System Architecture
+## 🖥️ World Map
 
 <pre>
 <span style="color: #61afef;">📂 Dr Sara Advanced Assignment</span>
-├── <span style="color: #e06c75;">📄 README.md</span>                <span style="color: #5c6370;"># You are here</span>
+├── <span style="color: #e06c75;">📄 README.md</span>                <span style="color: #5c6370;"># Start Menu</span>
 │
-├── <span style="color: #98c379;">📂 PDFs/</span>                     <span style="color: #e06c75;">📢 FINAL SUBMISSION</span>
+├── <span style="color: #98c379;">📂 PDFs/</span>                     <span style="color: #e06c75;">📢 FINAL BOSS LOOT</span>
 │   ├── 📜 Chapter[1-10]_Solutions.pdf
 │   ├── 📜 SectionAssignment1.pdf
 │   └── 📜 WebScraping.pdf
 │
-├── <span style="color: #d19a66;">📂 Chapters Assignments/</span>      <span style="color: #5c6370;"># OOP & Design Patterns</span>
+├── <span style="color: #d19a66;">📂 Chapters Assignments/</span>
 │   ├── 🐍 Chapter1/ ... Chapter10/
 │
-├── <span style="color: #c678dd;">📂 Section Assignment 1/</span>      <span style="color: #5c6370;"># Functional Programming</span>
+├── <span style="color: #c678dd;">📂 Section Assignment 1/</span>
 │   ├── 🐍 transform_data.py
 │   └── ...
 │
-└── <span style="color: #56b6c2;">📂 Web Scraping Assignment/</span>   <span style="color: #5c6370;"># Automation Scripts</span>
+└── <span style="color: #56b6c2;">📂 Web Scraping Assignment/</span>
     ├── 🐍 interpol.py
     └── 🐍 quotes.py
 </pre>
@@ -55,5 +55,5 @@
 ---
 
 <div align="center">
-<i>🚀 Crafted with simple code and pure logic.</i>
+<i>✨ Crafted with lines of code, gallons of coffee ☕, and +1000 Aura 🎮 ✨</i>
 </div>
