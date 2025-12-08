@@ -1,60 +1,60 @@
-# 🐍 Advanced Python Assignment
+<div align="center">
 
-> **Student Name:** Ahmed Osama Mohamed El-Ezaby  
-> **Section:** 1  
-> **Course:** Advanced Python (Dr. Sara)
+# 🚀 Advanced Python Masterpiece 🐍
 
-## 📂 Project Overview
+### **Ahmed Osama Mohamed El-Ezaby**
 
-This repository contains a comprehensive collection of solutions for the Advanced Python course. It covers a wide range of topics from Object-Oriented Programming and Design Patterns to Functional Programming and Web Scraping.
-
-## 🗂️ Repository Structure
-
-- **📂 Chapters Assignments/**  
-  Contains Python solutions for **Chapters 1-10**, covering:
-
-  - OOP Principles & Magic Methods
-  - Design Patterns (Singleton, Factory, Observer, etc.)
-  - Threading & Multiprocessing
-  - Decorators, Iterators & Generators
-
-- **📂 Section Assignment 1/**  
-  Solutions for practical list processing and functional programming tasks (Map, Lambda, Data Cleaning).
-
-- **📂 Web Scraping Assignment/**  
-  Automation scripts using **Selenium** to scrape real-world data:
-
-  - `interpol.py`: Extracts Red Notices from the Interpol website.
-  - `quotes.py`: Collects quotes and authors from _quotes.toscrape.com_.
-
-- **📄 PDFs/** & **📄 HTMLs/**  
-  Contains the **generated solution documents** for submission.
-  - Each assignment has a corresponding PDF with code, explanations, and actual execution outputs.
-
-## 🛠️ Requirements
-
-The operations in this project rely on the following Python libraries:
-
-```bash
-pip install selenium webdriver-manager torch flask matplotlib pandas
-```
-
-## 🚀 How to Run
-
-1. **Regular Problems:**
-   Navigate to any chapter folder and run the scripts normally:
-
-   ```bash
-   python problem1.py
-   ```
-
-2. **Web Scraping:**
-   The scrapers are optimized to run simply. Just execute:
-   ```bash
-   python interpol.py
-   ```
-   _Output CSV files will be generated in the same directory._
+_Section 1 | Dr. Sara's Course_
 
 ---
 
-_✨ Crafted with care for the Advanced Python Assignment._
+![Python](https://img.shields.io/badge/Python-3.13-blue?style=for-the-badge&logo=python&logoColor=yellow)
+![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)
+![Assignments](https://img.shields.io/badge/Assignments-100%25-orange?style=for-the-badge)
+
+</div>
+
+## �️ Expedition Map
+
+Welcome to my submission! Here is the treasure map to all the solutions.
+
+```mermaid
+graph TD;
+    Root[�📂 Project Root] --> PDF[📄 PDFs (Generic Solutions)];
+    Root --> Code[💻 Source Code];
+
+    PDF --> Final[🏆 Final Submission Files];
+
+    Code --> Ch[📚 Chapters 1-10];
+    Code --> Sec[⚡ Section Assignment 1];
+    Code --> Web[🕷️ Web Scraping];
+```
+
+## 📂 The Directory Tree
+
+<pre>
+<b>Dr Sara Advanced Assignment</b>
+├── 📄 <b>README.md</b>                <i><-- You are here!</i>
+│
+├── 📂 <b style="color:#e74c3c">PDFs/</b>                     📢 <b>SUBMIT THESE FILES!</b>
+│   ├── 📜 Chapter[1-10]_Solutions.pdf
+│   ├── 📜 SectionAssignment1_Solutions.pdf
+│   └── 📜 WebScraping_Solutions.pdf
+│
+├── 📂 <b>Chapters Assignments/</b>      🧠 <i>Deep Dive Implementation</i>
+│   ├── 🐍 Chapter1/ ... Chapter10/
+│
+├── 📂 <b>Section Assignment 1/</b>      ⚡ <i>Pure Functional Power</i>
+│   ├── 🐍 1_transform_data.py
+│   └── ...
+│
+└── 📂 <b>Web Scraping Assignment/</b>   �️ <i>The Web Crawlers</i>
+    ├── 🐍 interpol.py
+    └── 🐍 quotes.py
+</pre>
+
+---
+
+<div align="center">
+<i>✨ Crafted with lines of code and cups of coffee ✨</i>
+</div>
