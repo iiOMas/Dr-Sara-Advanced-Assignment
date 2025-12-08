@@ -1,65 +1,59 @@
-# 🎓 Advanced Python Assignment
-
 <div align="center">
 
-|            � Student             | 🔢 Section | 👩‍🏫 Professor |
-| :------------------------------: | :--------: | :----------: |
-| **Ahmed Osama Mohamed El-Ezaby** |   **01**   | **Dr. Sara** |
+# ⚡ Advanced Python Solutions ⚡
+
+### **Ahmed Osama Mohamed El-Ezaby**
+
+**Section 01**
 
 ![Python](https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Status](https://img.shields.io/badge/Review-Ready-success?style=for-the-badge)
+![Build](https://img.shields.io/badge/Build-Passing-success?style=for-the-badge)
+![Code](https://img.shields.io/badge/Code-Clean-blueviolet?style=for-the-badge)
+
+<br>
 
 </div>
 
 ---
 
-## 🗂️ Project Dashboard
-
-### 📢 Submission Files (Required)
-
-These are the final generated files you need to submit.
-
-| Type        | File Name            | Description                                                         |
-| :---------- | :------------------- | :------------------------------------------------------------------ |
-| � **PDF**   | [`PDFs/`](./PDFs/)   | Contains all solution PDFs (Chapters 1-10, Section 1, WebScraping). |
-| 🌐 **HTML** | [`HTMLs/`](./HTMLs/) | web versions of the answers.                                        |
-
----
-
-### � Source Code Navigation
-
-<details open>
-<summary><b>Click to Expand/Collapse Project Tree 🌳</b></summary>
-
-```bash
-Dr Sara Advanced Assignment
-├── 📂 Chapters Assignments/           # 📚 Book Chapters 1-10
-│   ├── Chapter1/  (OOP)
-│   ├── Chapter2/  (Metaclasses)
-│   ├── ...
-│   └── Chapter10/ (Design Patterns)
-│
-├── 📂 Section Assignment 1/           # 🧩 Functional Programming
-│   ├── 1_transform_data.py
-│   └── ...
-│
-├── 📂 Web Scraping Assignment/        # 🕸️ Selenium Automation
-│   ├── interpol.py
-│   └── quotes.py
-│
-└── 📄 README.md                       # 📍 You are here
-```
-
-</details>
-
----
-
-## 🚀 Quick Actions
-
-- **To view solutions:** Go to the `PDFs` folder.
-- **To run scraping:** `python "Web Scraping Assignment/interpol.py"`
-- **To check logic:** Browsing `Chapters Assignments/` is recommended.
+## � Project Hub
 
 <div align="center">
-<sub>🚀 Ready for Submission | 2025</sub>
+
+|  📂 **Submission Files**  |              📁 **Source Code**               |
+| :-----------------------: | :-------------------------------------------: |
+| [`📂 View PDFs`](./PDFs/) | [`📂 Browse Code`](./Chapters%20Assignments/) |
+|  _Final Solutions Ready_  |             _Raw Implementation_              |
+
+</div>
+
+---
+
+## 🖥️ System Architecture
+
+<pre>
+<span style="color: #61afef;">📂 Dr Sara Advanced Assignment</span>
+├── <span style="color: #e06c75;">📄 README.md</span>                <span style="color: #5c6370;"># You are here</span>
+│
+├── <span style="color: #98c379;">📂 PDFs/</span>                     <span style="color: #e06c75;">📢 FINAL SUBMISSION</span>
+│   ├── 📜 Chapter[1-10]_Solutions.pdf
+│   ├── 📜 SectionAssignment1.pdf
+│   └── 📜 WebScraping.pdf
+│
+├── <span style="color: #d19a66;">📂 Chapters Assignments/</span>      <span style="color: #5c6370;"># OOP & Design Patterns</span>
+│   ├── 🐍 Chapter1/ ... Chapter10/
+│
+├── <span style="color: #c678dd;">📂 Section Assignment 1/</span>      <span style="color: #5c6370;"># Functional Programming</span>
+│   ├── 🐍 transform_data.py
+│   └── ...
+│
+└── <span style="color: #56b6c2;">📂 Web Scraping Assignment/</span>   <span style="color: #5c6370;"># Automation Scripts</span>
+    ├── 🐍 interpol.py
+    └── 🐍 quotes.py
+</pre>
+
+---
+
+<div align="center">
+<i>🚀 Crafted with simple code and pure logic.</i>
 </div>
