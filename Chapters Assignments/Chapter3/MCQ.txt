@@ -1,0 +1,41 @@
+Which of the following is a characteristic of a pure function?
+a) Depends on global variables
+b) Produces side effects
+c)Always returns the same output for the same input
+d) Modifies input arguments
+
+c) Always returns the same output for the same input
+
+Which functional programming concept ensures that once a variable is assigned, it 
+cannot be changed?
+a) Recursion
+b)Immutability
+c) Closures
+d) Memoization
+
+b) Immutability
+
+Which built-in function applies a function to all elements of an iterable and returns an 
+iterator?
+a)filter()
+b) reduce()
+c) map()
+d)zip()
+
+c) map()
+
+Which module provides the reducefunction in Python?
+a)operator
+b) itertools
+c) functools
+d) collections
+
+c) functools
+
+The filter()function in Python returns:
+a) A list of all elements
+b)An iterator containing elements that satisfy the condition
+c) A tuple of matching elements
+d) None
+
+b) An iterator containing elements that satisfy the condition

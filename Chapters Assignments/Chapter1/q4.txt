@@ -1,0 +1,11 @@
+PyPy vs CPython:
+- PyPy is faster because it compiles code while running
+- Good for long tasks that need speed
+
+Jython vs CPython:
+- Jython runs on Java
+- Lets Python code work with Java libraries
+
+Use cases:
+- PyPy: Fast programs, web servers
+- Jython: Programs that need Java

@@ -1,0 +1,81 @@
+1. Which Python library is best suited for sending HTTP requests?
+a) os
+b) requests
+c) selenium
+d) re
+2. Which function in requests is used to fetch a webpage?
+a) requests.open()
+b) requests.page()
+c) requests.get()
+d) requests.read()
+3. In BeautifulSoup, which method is used to extract all <a> tags?
+a) soup.find("a")
+b) soup.select("a")
+c) soup.fmd_all("a")
+d) soup.get("a")
+4. What does the .text property of a BeautifulSoup element return?
+a) The HTML tags
+b) The attribute values
+c) The inner text of the tag
+d) None of the above
+5. Which library is used to automate interaction with JavaScript-heavy websites?
+a) requests
+b) BeautifulSoup
+c) re
+d) Selenium
+6. Which of the following is an ethical consideration in web scraping?
+a) Ignoring robots.txt
+b) Scraping sensitive/private data
+c) Respecting rate limits
+d) Stealing copyrighted material
+7. The compile () function is used in scraping to:
+a) Convert Python code into machine language
+b) Compile JavaScript on a page
+c) Compile HTML into text
+d) None of the above
+
+
+1. Which Python library is best suited for sending HTTP requests? 
+b) requests 
+
+
+
+
+
+2. Which function in requests is used to fetch a webpage? 
+c) requests.get() 
+
+
+
+
+
+3. In BeautifulSoup, which method is used to extract all <a> tags? 
+c) soup.find_all("a") 
+
+
+
+
+
+4. What does the .text property of a BeautifulSoup element return? 
+c) The inner text of the tag 
+
+
+
+
+
+5. Which library is used to automate interaction with JavaScript-heavy websites? 
+d) Selenium
+
+
+
+
+
+6. Which of the following is an ethical consideration in web scraping? 
+c) Respecting rate limits 
+
+
+
+
+
+7. The compile() function is used in scraping to: 
+d) None of the above 

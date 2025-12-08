@@ -1,0 +1,74 @@
+Multiple Choice Questions (MCQs)
+1. Which of the following is NOT a core feature of NumPy?
+a) N-dimensional arrays
+b) Vectorized operations
+c) Web routing and URL mapping
+d) Broadcasting
+2. In Pandas, which method is used to group data for aggregation?
+a) group()
+b)aggregate()
+c)groupby()
+d)merge()
+3. Which library provides high-level visualization functions like heatmap and
+pairplot?
+a) Matplotlib
+b) Seaborn
+c) NumPy
+d) SciPy
+4. Flask is considered a:
+a) Micro web framework
+b) Full-stack web framework
+c) Machine learning library
+d) Numerical computing library
+5. In Django ORM, a database table is typically represented as:
+a) A Python dictionary
+b) A Pandas DataFrame
+c) A model class
+d) A NumPy array
+6. Which library uses tensors and is widely used for deep learning?
+a) TensorFlow
+b) Flask
+c) Pandas
+d) Matplotlib
+7. Which of the following can be achieved with SciPy but not directly with NumPy?
+a) Eigenvalues computation
+b) Array creation
+c) Element-wise multiplication
+d) Broadcasting
+8. Which statement is true regarding PyTorch?
+a) It does not support GPU acceleration.
+b) It is mainly used for scientific computing like NumPy.
+c) It supports dynamic computation graphs.
+d) It cannot be used for deep learning
+
+1. Which of the following is NOT a core feature of NumPy?
+c) Web routing and URL mapping
+
+
+2. In Pandas, which method is used to group data for aggregation? 
+c) groupby()
+
+
+3. Which library provides high-level visualization functions like heatmap and 
+pairplot?
+b) Seaborn
+
+
+4. Flask is considered a: 
+a) Micro web framework
+
+
+5. In Django ORM, a database table is typically represented as:
+c) A model class
+
+
+6. Which library uses tensors and is widely used for deep learning?
+a) TensorFlow
+
+
+7. Which of the following can be achieved with SciPy but not directly with NumPy?
+a) Eigenvalues computation
+
+
+8. Which statement is true regarding PyTorch?
+c) It supports dynamic computation graphs

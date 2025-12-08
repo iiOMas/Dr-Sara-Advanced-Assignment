@@ -1,0 +1,7 @@
+Question 19: Define functional programming and list two of its main principles.
+
+Answer:
+Functional programming focuses on using functions and avoids changing state or data.
+Two main principles are:
+1. Pure functions.
+2. Immutability.

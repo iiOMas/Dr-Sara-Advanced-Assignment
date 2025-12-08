@@ -1,0 +1,50 @@
+1. Which Python module is included in the standard library for working with SQLite
+databases?
+a) mysql.connector
+b) psycopg2
+c) sqlite3
+d) sqlalchemy
+2. What does conn.commit ( ) do after an insert statement?
+a) Closes the database connection
+b) Saves changes permanently in the database
+c) Rolls back the transaction
+d) Executes the SQL query again
+3. Which placeholder style is used in parameterized queries with sqlite3?
+a) %s
+b) :param
+c) ?
+d) $1
+4. Which method is used to fetch only the first row of a query result?
+a) fetchall ()
+b) fetchmany ( )
+c) fetchone ()
+d) next ()
+5. In SQLAlchemy, which class is commonly used to define ORM models?
+a) Base
+b) Mapper
+c) Session
+d) Engine
+
+1. Which Python module is included in the standard library for working with SQLite 
+databases? 
+c) sqlite3
+
+
+
+2.What does conn.commit() do after an INSERT statement? 
+b) Saves changes permanently in the database 
+
+
+
+3. Which placeholder style is used in parameterized queries with sqlite3? 
+c) ? 
+
+
+
+4. Which method is used to fetch only the first row of a query result? 
+c) fetchone() 
+
+
+
+5. In SQLAlchemy, which class is commonly used to define ORM models? 
+a) Base 
